@@ -19,3 +19,13 @@ keywords:
   - "two-point kernel"
   - "strain eigenvalues"
 doi: "10.5281/zenodo.23627618"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.23627617
+    description: 'Zenodo concept DOI (all versions): On Local Two-Point Strain Coercivity in the 3D Vorticity Equation'
+  - type: doi
+    value: 10.5281/zenodo.23867599
+    description: 'Zenodo concept DOI (all versions): On Local Two-Point Strain Coercivity in the 3D Vorticity Equation'
+  - type: doi
+    value: 10.5281/zenodo.23867600
+    description: 'Zenodo current version 1.0.0 (2026-09-25): On Local Two-Point Strain Coercivity in the 3D Vorticity Equation'
