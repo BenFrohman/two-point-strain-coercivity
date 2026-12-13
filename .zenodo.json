@@ -2,8 +2,8 @@
   "title": "On Local Two-Point Strain Coercivity in the 3D Vorticity Equation",
   "upload_type": "publication",
   "publication_type": "preprint",
-  "publication_date": "2026-09-25",
-  "version": "1.0.0",
+  "publication_date": "2026-12-12",
+  "version": "1.0.2",
   "creators": [
     {
       "name": "Frohman, Benjamin Stanley",
@@ -31,5 +31,5 @@
       "scheme": "url"
     }
   ],
-  "doi": "10.5281/zenodo.23627618"
+  "doi": "10.5281/zenodo.25139504"
 }
