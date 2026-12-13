@@ -10,15 +10,15 @@ authors:
 license: "Apache-2.0"
 repository-code: "https://github.com/BenFrohman/two-point-strain-coercivity"
 url: "https://github.com/BenFrohman/two-point-strain-coercivity"
-version: "1.0.0"
-date-released: "2026-09-25"
+version: "1.0.2"
+date-released: "2026-12-12"
 keywords:
   - "Navier-Stokes"
   - "vorticity stretching"
   - "Constantin-Fefferman"
   - "two-point kernel"
   - "strain eigenvalues"
-doi: "10.5281/zenodo.23627618"
+doi: "10.5281/zenodo.25139504"
 identifiers:
   - type: doi
     value: 10.5281/zenodo.23627617
@@ -29,3 +29,9 @@ identifiers:
   - type: doi
     value: 10.5281/zenodo.23867600
     description: 'Zenodo current version 1.0.0 (2026-09-25): On Local Two-Point Strain Coercivity in the 3D Vorticity Equation'
+  - type: doi
+    value: 10.5281/zenodo.24810602
+    description: 'Prior version 1.0.1: On Local Two-Point Strain Coercivity in the 3D Vorticity Equation'
+  - type: doi
+    value: 10.5281/zenodo.23627618
+    description: 'Prior version 1.0.0: On Local Two-Point Strain Coercivity in the 3D Vorticity Equation'
